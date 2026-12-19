@@ -1,0 +1,37 @@
+{
+  "slug": "etsy-shopify-image-watermark-renamer",
+  "product_name": "Zanpath E-Commerce Batch Image & Watermark Studio",
+  "product_name_zh": "Zanpath 跨境电商批量修图水印与 SKU 重命名工作室",
+  "category": "Image / E-Commerce",
+  "version": "1.1.0",
+  "exe_name": "ZanpathBatchImageStudio.exe",
+  "exe_size_bytes": 18536430,
+  "exe_size_mb": 17.68,
+  "exe_sha256": "8D68B6381C5B1FC53A8DC1AA25B0F10B6CBA123B44C71E1B96D3471206BE9884",
+  "r2_download_url": "https://dl.zanpath.com/tools/etsy-shopify-image-watermark-renamer/ZanpathBatchImageStudio.exe",
+  "pricing": {
+    "one_time_usd": 24.9,
+    "monthly_usd": 9.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "watermark",
+    "batch-image-resizer",
+    "webp-converter",
+    "sku-renamer",
+    "shopify-tools",
+    "windows-portable"
+  ]
+}
